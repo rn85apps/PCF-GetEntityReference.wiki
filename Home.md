@@ -1,0 +1,1 @@
+Basic example of how to get the entity reference of the CDS form record in the Power Apps Component Framework.
